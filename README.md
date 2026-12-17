@@ -1,13 +1,4 @@
-<!-- Banner (export a slim dark-blue banner from Canva and host via your repo's assets) -->
-<p align="center">
-  <img src="https://i.postimg.cc/CMZm9SBk/header-banner.png" alt="Viren Tated — Applied Math & Computer Engineering" width="100%" />
-</p>
-
 <h1 align="center">Hi, I’m Viren 👋</h1>
-
-<p align="center">
-  Applied Mathematics & Computer Engineering @ Queen’s • Building software + ML systems • Quant-curious
-</p>
 
 <p align="center">
   <a href="mailto:viren.tated@queensu.ca"><img alt="Email" src="https://img.shields.io/badge/Email-viren.tated%40queensu.ca-informational?logo=gmail"></a>
